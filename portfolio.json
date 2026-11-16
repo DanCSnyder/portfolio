@@ -22,7 +22,7 @@
       "context": "CX Web team supporting the subscriber experience across the rental lifecycle",
       "bullets": [
         "Built, on my own initiative, Playwright + axe-core accessibility testing and a compliance dashboard that became the company's legal compliance system, taking several hundred WCAG violations to 2.2 AA, with CI checks and scheduled reports guarding against regressions",
-        "Owned end-to-end delivery of Closet Lists in Vue.js and Node.js, including nav drawer, add-to-list drawer, toast notifications and product detail page integrations, increasing subscriber engagement by 33%",
+        "Led Closet Lists end to end with design and product, from ticket breakdown to delivery in Vue.js (nav drawer, add-to-list drawer, toasts, product detail page integration), increasing subscriber engagement by 33%",
         "Led design and implementation of animated box-scanning UI and custom GA4 events with Lottie.js, reducing subscriber drop-off during the rental return process by 27%",
         "Designed and built RMS tooling for internal customer service teams in TypeScript, delivering RMA creation and deletion, order-detail integrations and status-based order history filtering to accelerate inquiry resolution",
         "Designed product color picker in Vue.js with shared logic across box edit and PDP, driving a 21% increase in box conversion",
@@ -30,7 +30,8 @@
         "Led Universal Analytics to GA4 migration for the Rent web platform, defining custom event schemas to keep tracking continuous for sign-up, login and product interaction flows"
       ],
       "highlights": [
-        "brag/entries/backfill-nuuly-accessibility.md"
+        "brag/entries/backfill-nuuly-accessibility.md",
+        "brag/entries/backfill-nuuly-closet-lists.md"
       ]
     },
     {
