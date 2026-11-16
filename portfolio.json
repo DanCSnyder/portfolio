@@ -1,0 +1,153 @@
+{
+  "_about": "Master record for your job search. Lives in your portfolio repo next to brag/ and case-studies/. GitHub, your resume and LinkedIn are built from this file and checked against it with scripts/sync_check.py. Keep it public-safe: no client names under NDA, no private links. experience[].bullets is the full superset merged from every resume version (Master, V2, V3, V4); each tailored resume picks a subset.",
+  "profile": {
+    "name": "Dan Snyder",
+    "headline": "Frontend-focused software engineer building accessible, conversion-driving e-commerce experiences in Vue, React and TypeScript",
+    "target_role": "Senior Frontend Engineer",
+    "onet_code": "15-1254.00",
+    "summary": "Software engineer with 9+ years building e-commerce and subscription experiences at Nuuly, Gopuff and Facebook (Oculus). I own features end to end in Vue, React, TypeScript and Node, and measure them: +33% engagement, +21% conversion, -27% drop-off, and WCAG 2.2 AA accessibility automation.",
+    "location": "Philadelphia, PA"
+  },
+  "links": {
+    "site": "",
+    "github": "https://github.com/DanCSnyder",
+    "linkedin": "https://www.linkedin.com/in/daniel-snyder"
+  },
+  "experience": [
+    {
+      "title": "Software Engineer",
+      "org": "Nuuly",
+      "start": "2022-07",
+      "end": "present",
+      "context": "CX Web team supporting the subscriber experience across the rental lifecycle",
+      "bullets": [
+        "Built, on my own initiative, Playwright + axe-core accessibility testing and a compliance dashboard that became the company's legal compliance system, taking several hundred WCAG violations to 2.2 AA, with CI checks and scheduled reports guarding against regressions",
+        "Owned end-to-end delivery of Closet Lists in Vue.js and Node.js, including nav drawer, add-to-list drawer, toast notifications and product detail page integrations, increasing subscriber engagement by 33%",
+        "Led design and implementation of animated box-scanning UI and custom GA4 events with Lottie.js, reducing subscriber drop-off during the rental return process by 27%",
+        "Designed and built RMS tooling for internal customer service teams in TypeScript, delivering RMA creation and deletion, order-detail integrations and status-based order history filtering to accelerate inquiry resolution",
+        "Designed product color picker in Vue.js with shared logic across box edit and PDP, driving a 21% increase in box conversion",
+        "Redesigned subscriber onboarding flows (subscription overview, account creation, waitlist gating) in Vue.js, improving conversion through the new subscriber funnel by 15%",
+        "Led Universal Analytics to GA4 migration for the Rent web platform, defining custom event schemas to keep tracking continuous for sign-up, login and product interaction flows"
+      ],
+      "highlights": [
+        "brag/entries/backfill-nuuly-accessibility.md"
+      ]
+    },
+    {
+      "title": "Software Engineer Consultant",
+      "org": "Open Throttle Consulting",
+      "start": "2021-07",
+      "end": "2022-07",
+      "context": "Helping venture-backed startups scale faster",
+      "bullets": [
+        "Redesigned photo preview components with React Slider and Cloudinary, improving performance and UX",
+        "Built new filters for a search redesign with Rails and Elasticsearch to improve responsiveness and reliability",
+        "Redesigned market calculations with TypeScript and Rails to improve UX across market-listing combinations",
+        "Leveraged TypeScript and Redux/Context to build new features with better code standards and safer deployments",
+        "Overhauled testing framework with helper logic to make tests easier to write and increase total coverage"
+      ],
+      "highlights": []
+    },
+    {
+      "title": "Software Engineer",
+      "org": "Gopuff",
+      "start": "2020-03",
+      "end": "2021-09",
+      "context": "Shopping team, landing page to delivery",
+      "bullets": [
+        "Architected pre-checkout upsell recommendation logic in Node and Vue, improving AOV by more than $0.60 per order",
+        "Rebuilt notification microservice with SendGrid and Twilio, improving status notifications on 30k orders per day",
+        "Migrated UI components to reach parity between the React Native and legacy Vue codebases, enabling partial rollouts",
+        "Designed dynamic product description pages with Cosmos DB, Node and Vue, enabling exclusive brand partnerships estimated at $3M/year in revenue",
+        "Led Agile workflow and cross-functional meetings for time-sensitive projects in a legacy monolith, estimated to add $2M/year in revenue",
+        "Designed and implemented Azure pipelines with DevOps, avoiding a 2-month delay in releasing new ad and product features",
+        "Delivered complex React Native UIs with clean componentization, using Hooks to simplify integration with app context",
+        "Mentored a new hire and a recent college grad, delegating tasks and providing technical guidance across the product lifecycle"
+      ],
+      "highlights": []
+    },
+    {
+      "title": "Contract Enterprise Engineer",
+      "org": "Facebook",
+      "start": "2018-06",
+      "end": "2019-10",
+      "context": "E-commerce Engineering for Oculus and B*8",
+      "bullets": [
+        "Led buy and checkout UI refactor that increased cart conversion by 7%, using A/B testing and experimentation",
+        "Improved frontend test coverage from 3% to 60% with Jest and Enzyme unit and integration tests",
+        "Lowered cart abandonment by up to 20% by adding logging across the buy flow and integrating GraphQL and Relay, cutting load times by up to 2 seconds",
+        "Led internationalization of all key Oculus e-commerce components to support 22 shipping countries",
+        "Designed cart tax and currency calculations to support cross-border shipping between 6 key countries",
+        "Extended user privacy nonce logic to simplify account access from emails, decreasing support tickets by 18%",
+        "Implemented email notification preferences for B*8 products and promotions in Hack and React, driving more returning users to the buy flow",
+        "Delivered reusable, responsive components for modern mobile and web browsers (72% of traffic was mobile)",
+        "Leveraged React and Flow to remove duplication and improve encapsulation and maintainability",
+        "Designed retry script and cron job across multiple fulfillment service APIs to improve order-hold notifications for potential fraud and abuse",
+        "Diagnosed and fixed bugs in legacy code for other engineering teams on client-reported issues"
+      ],
+      "highlights": []
+    },
+    {
+      "title": "Contract UX Engineer",
+      "org": "Google",
+      "start": "2017-11",
+      "end": "2018-02",
+      "context": "Small design and product team building periodical search tooling",
+      "bullets": [
+        "Designed front-end architecture with React and Redux for a performant, reusable, responsive UI",
+        "Created custom Material UI components used in Constellation's later personalized platforms",
+        "Built search UI for metadata and tag components that were reused across later Constellation projects",
+        "Created a query-generation API so Google research teams could integrate with the internal Research API, with REST best practices and thorough documentation"
+      ],
+      "highlights": []
+    },
+    {
+      "title": "Frontend Engineer",
+      "org": "iCharts",
+      "start": "2017-02",
+      "end": "2017-11",
+      "context": "Cloud analytics and BI application for NetSuite and Google Cloud",
+      "bullets": [
+        "Developed internal charting library with D3 v4 for responsive pie and bar charts",
+        "Integrated the API with React and Redux so users could build dynamic pivot tables, line and area charts",
+        "Consolidated React structure across the app with Recompose for a maintainable functional (HOC) paradigm",
+        "Improved decorator functions tracking chart-building state, reducing code duplication",
+        "Built filtering features with React DnD, adding new search parameters for data visualization"
+      ],
+      "highlights": []
+    },
+    {
+      "title": "Offshore Field Technical Analyst",
+      "org": "Schlumberger",
+      "start": "2014",
+      "end": "2015",
+      "context": "Reservoir characterization and drilling production technology",
+      "bullets": [
+        "Saved a client $1.5M by accurately assessing a drill pipe issue that could have led to a well blowout",
+        "Designed and built a software tool that saved colleagues 200+ working hours",
+        "Awarded highest Crew Rating in the Gulf of Mexico for communication and teamwork (April to June 2015)"
+      ],
+      "highlights": []
+    }
+  ],
+  "education": [
+    {
+      "school": "Hack Reactor",
+      "credential": "Advanced Software Engineering Immersive",
+      "year": "2016"
+    },
+    {
+      "school": "Pennsylvania State University",
+      "credential": "B.S. in Geosciences",
+      "year": "2009-2014"
+    }
+  ],
+  "artifacts": [],
+  "_artifacts_todo": "No current public artifacts yet. Recent public GitHub work is from 2022 (nuulyProject, indyEvents). The Playwright + axe-core accessibility harness is the strongest candidate for a public, NDA-safe rebuild (depth 3). Mahan Electric site is a possible deployed artifact (depth 2) if the client agrees to it being public.",
+  "brag": {
+    "entries": "brag/entries",
+    "inbox": "brag/inbox",
+    "_note": "Friday Setup writes raw pulls to brag/inbox (git-ignored). Curated, public-safe entries are promoted to brag/entries and can be published as a Shipped log on your site."
+  },
+  "_depth_ladder": "1 local | 2 deployed | 3 engineered (tests, CI, evals, ADRs, observability) | 4 used (real users, measured outcome)"
+}
