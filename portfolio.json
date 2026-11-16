@@ -26,7 +26,7 @@
         "Led design and build of a box-scanning return flow in Vue.js with Lottie.js animation, registering returns as soon as the carrier scans the box instead of waiting on warehouse check-in; custom GA4 funnel events showed a 27% drop in return-process drop-off",
         "Led design and build of internal RMS tooling in TypeScript for a 15-20 agent customer service team: RMA creation and deletion, order-detail integrations and status-based order history filtering to speed inquiry resolution",
         "Led design and build of a product color picker in Vue.js with logic shared across box edit and the product detail page, driving a 21% increase in box conversion (product swaps to completed boxes)",
-        "Redesigned subscriber onboarding flows (subscription overview, account creation, waitlist gating) in Vue.js, improving conversion through the new subscriber funnel by 15%",
+        "Solely redesigned subscriber onboarding against a deadline (subscription overview, account creation, waitlist gating) in Vue.js, raising overall sign-up conversion by 15%",
         "Led Universal Analytics to GA4 migration for the Rent web platform, defining custom event schemas to keep tracking continuous for sign-up, login and product interaction flows"
       ],
       "highlights": [
@@ -34,7 +34,8 @@
         "brag/entries/backfill-nuuly-closet-lists.md",
         "brag/entries/backfill-nuuly-box-scanning.md",
         "brag/entries/backfill-nuuly-rms-tooling.md",
-        "brag/entries/backfill-nuuly-color-picker.md"
+        "brag/entries/backfill-nuuly-color-picker.md",
+        "brag/entries/backfill-nuuly-onboarding.md"
       ]
     },
     {
