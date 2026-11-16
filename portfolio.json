@@ -23,7 +23,7 @@
       "bullets": [
         "Built, on my own initiative, Playwright + axe-core accessibility testing and a compliance dashboard that became the company's legal compliance system, taking several hundred WCAG violations to 2.2 AA, with CI checks and scheduled reports guarding against regressions",
         "Led Closet Lists end to end with design and product, from ticket breakdown to delivery in Vue.js (nav drawer, add-to-list drawer, toasts, product detail page integration), increasing subscriber engagement by 33%",
-        "Led design and implementation of animated box-scanning UI and custom GA4 events with Lottie.js, reducing subscriber drop-off during the rental return process by 27%",
+        "Led design and build of a box-scanning return flow in Vue.js with Lottie.js animation, letting subscribers mark returns instantly instead of waiting on warehouse check-in; custom GA4 funnel events showed a 27% drop in return-process drop-off",
         "Designed and built RMS tooling for internal customer service teams in TypeScript, delivering RMA creation and deletion, order-detail integrations and status-based order history filtering to accelerate inquiry resolution",
         "Designed product color picker in Vue.js with shared logic across box edit and PDP, driving a 21% increase in box conversion",
         "Redesigned subscriber onboarding flows (subscription overview, account creation, waitlist gating) in Vue.js, improving conversion through the new subscriber funnel by 15%",
@@ -31,7 +31,8 @@
       ],
       "highlights": [
         "brag/entries/backfill-nuuly-accessibility.md",
-        "brag/entries/backfill-nuuly-closet-lists.md"
+        "brag/entries/backfill-nuuly-closet-lists.md",
+        "brag/entries/backfill-nuuly-box-scanning.md"
       ]
     },
     {
