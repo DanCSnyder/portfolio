@@ -60,7 +60,7 @@
       "context": "Shopping team, landing page to delivery",
       "bullets": [
         "Architected pre-checkout upsell recommendation logic in Node and Vue, improving AOV by more than $0.60 per order",
-        "Rebuilt notification microservice with SendGrid and Twilio, improving status notifications on 30k orders per day",
+        "Rebuilt the order-status notification microservice on Azure Functions with one other engineer, owning the service and its API; integrated SendGrid and Twilio to improve notification delivery and reduce customer service contacts across 30k orders a day",
         "Migrated UI components to reach parity between the React Native and legacy Vue codebases, enabling partial rollouts",
         "Designed dynamic product description pages with Cosmos DB, Node and Vue, enabling exclusive brand partnerships estimated at $3M/year in revenue",
         "Led Agile workflow and cross-functional meetings for time-sensitive projects in a legacy monolith, estimated to add $2M/year in revenue",
@@ -68,7 +68,9 @@
         "Delivered complex React Native UIs with clean componentization, using Hooks to simplify integration with app context",
         "Mentored a new hire and a recent college grad, delegating tasks and providing technical guidance across the product lifecycle"
       ],
-      "highlights": []
+      "highlights": [
+        "brag/entries/backfill-gopuff-notifications.md"
+      ]
     },
     {
       "title": "Contract Enterprise Engineer",
