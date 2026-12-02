@@ -5,11 +5,12 @@
     "headline": "Frontend-focused software engineer building accessible, conversion-driving e-commerce experiences in Vue, React and TypeScript",
     "target_role": "Senior Frontend Engineer",
     "onet_code": "15-1254.00",
-    "summary": "Software engineer with 9+ years building e-commerce and subscription experiences at Nuuly, Gopuff and Facebook (Oculus). I own features end to end in Vue, React, TypeScript and Node, and measure them: +33% engagement, +21% conversion, -27% drop-off, and WCAG 2.2 AA accessibility automation.",
+    "summary": "Software engineer with nearly 10 years building e-commerce and subscription experiences at Nuuly, Gopuff and Facebook (Oculus). Owns features end to end in Vue, React, TypeScript and Node, and measures them: +33% engagement, +21% conversion, -27% drop-off, and WCAG 2.2 AA accessibility automation.",
     "location": "Philadelphia, PA"
   },
   "links": {
     "site": "",
+    "email": "daniel.c.snyder@gmail.com",
     "github": "https://github.com/DanCSnyder",
     "linkedin": "https://www.linkedin.com/in/daniel-snyder"
   },
@@ -21,12 +22,12 @@
       "end": "present",
       "context": "CX Web team supporting the subscriber experience across the rental lifecycle",
       "bullets": [
-        "Built, on my own initiative, Playwright + axe-core accessibility testing and a compliance dashboard that became the company's legal compliance system, taking several hundred WCAG violations to 2.2 AA, with CI checks and scheduled reports guarding against regressions",
+        "Self-initiated and built Playwright + axe-core accessibility testing and a compliance dashboard that became the company's legal compliance system, taking several hundred WCAG violations to 2.2 AA, with CI checks and scheduled reports guarding against regressions",
         "Led Closet Lists end to end with design and product, from ticket breakdown to delivery in Vue.js (nav drawer, add-to-list drawer, toasts, product detail page integration), increasing subscriber engagement by 33%",
-        "Led design and build of a box-scanning return flow in Vue.js with Lottie.js animation, registering returns as soon as the carrier scans the box instead of waiting on warehouse check-in; custom GA4 funnel events showed a 27% drop in return-process drop-off",
-        "Led design and build of internal RMS tooling in TypeScript for a 15-20 agent customer service team: RMA creation and deletion, order-detail integrations and status-based order history filtering to speed inquiry resolution",
-        "Led design and build of a product color picker in Vue.js with logic shared across box edit and the product detail page, driving a 21% increase in box conversion (product swaps to completed boxes)",
-        "Solely redesigned subscriber onboarding against a deadline (subscription overview, account creation, waitlist gating) in Vue.js, raising overall sign-up conversion by 15%"
+        "Designed and built a box-scanning return flow in Vue.js with Lottie.js animation, registering returns as soon as the carrier scans the box instead of waiting on warehouse check-in; custom GA4 funnel events showed a 27% drop in return-process drop-off",
+        "Built internal RMS tooling in TypeScript for a 15-20 agent customer service team: RMA creation and deletion, order-detail integrations and status-based order history filtering to speed inquiry resolution",
+        "Shipped a product color picker in Vue.js with logic shared across box edit and the product detail page, driving a 21% increase in box conversion (product swaps to completed boxes)",
+        "Solely redesigned subscriber onboarding against a deadline (subscription overview, account creation, waitlist gating), raising overall sign-up conversion by 15%"
       ],
       "highlights": [
         "brag/entries/backfill-nuuly-accessibility.md",
@@ -83,7 +84,7 @@
         "Led buy and checkout UI refactor that increased cart conversion by 7%, using A/B testing and experimentation",
         "Improved frontend test coverage from 3% to 60% with Jest and Enzyme unit and integration tests",
         "Lowered cart abandonment by up to 20% by adding logging across the buy flow and integrating GraphQL and Relay, cutting load times by up to 2 seconds",
-        "Led internationalization of all key Oculus e-commerce components to support 22 shipping countries",
+        "Internationalized all key Oculus e-commerce components for 22 shipping countries",
         "Designed cart tax and currency calculations to support cross-border shipping between 6 key countries",
         "Extended user privacy nonce logic to simplify account access from emails, decreasing support tickets by 18%",
         "Implemented email notification preferences for B*8 products and promotions in Hack and React, driving more returning users to the buy flow",
@@ -144,8 +145,31 @@
       "year": "2009-2014"
     }
   ],
-  "artifacts": [],
-  "_artifacts_todo": "No current public artifacts yet. Recent public GitHub work is from 2022 (nuulyProject, indyEvents). The Playwright + axe-core accessibility harness is the strongest candidate for a public, NDA-safe rebuild (depth 3). Mahan Electric site is a possible deployed artifact (depth 2) if the client agrees to it being public.",
+  "artifacts": [
+    {
+      "name": "mahan-electric",
+      "one_liner": "Booking site for a local electrician: service requests email the owner, with an optional SMS confirmation to the customer",
+      "url": "https://mahan-electric.vercel.app",
+      "repo": "",
+      "depth": 2,
+      "skills": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Node.js",
+        "REST APIs",
+        "Vercel"
+      ],
+      "evidence": [
+        "unit tests for booking validation",
+        "pre-launch audit fixes in pull requests",
+        "deployed on Vercel"
+      ],
+      "case_study": "case-studies/mahan-electric.md"
+    }
+  ],
+  "_artifacts_todo": "Mahan Electric added (depth 2; repo private, live site in coming-soon mode until launch). Next: the Playwright + axe-core accessibility monitor, a public NDA-safe rebuild (depth 3).",
   "brag": {
     "entries": "brag/entries",
     "inbox": "brag/inbox",
