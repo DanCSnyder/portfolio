@@ -148,28 +148,34 @@
   "artifacts": [
     {
       "name": "mahan-electric",
-      "one_liner": "Booking site for a local electrician: service requests email the owner, with an optional SMS confirmation to the customer",
-      "url": "https://mahan-electric.vercel.app",
+      "one_liner": "Booking site and owner dashboard for a local electrician: requests saved to Postgres, magic-link sign-in, lead pipeline and metrics",
+      "url": "https://www.bmahanelectric.com",
       "repo": "",
-      "depth": 2,
+      "depth": 3,
       "skills": [
         "Next.js",
         "React",
         "TypeScript",
         "Tailwind CSS",
+        "PostgreSQL",
+        "SQL",
+        "Authentication",
         "Node.js",
         "REST APIs",
-        "Vercel"
+        "Vercel",
+        "GitHub Actions"
       ],
       "evidence": [
-        "unit tests for booking validation",
-        "pre-launch audit fixes in pull requests",
-        "deployed on Vercel"
+        "28 tests (node:test), 9 against a separate Neon test branch",
+        "GitHub Actions CI runs types, lint, format and all tests on every pull request",
+        "4 SQL migrations; each feature shipped as a pull request with a test plan",
+        "public dashboard demo with made-up data, guarded by a test",
+        "launched December 2026; the owner uses the dashboard"
       ],
       "case_study": "case-studies/mahan-electric.md"
     }
   ],
-  "_artifacts_todo": "Mahan Electric added (depth 2; repo private, live site in coming-soon mode until launch). Next: the Playwright + axe-core accessibility monitor, a public NDA-safe rebuild (depth 3).",
+  "_artifacts_todo": "Mahan Electric launched 2026-12-16 with an owner dashboard (depth 3: tests and CI on every PR, repo private by choice). To reach depth 4: report leads per week and jobs won after a full month. Next artifact: the Playwright + axe-core accessibility monitor.",
   "brag": {
     "entries": "brag/entries",
     "inbox": "brag/inbox",
