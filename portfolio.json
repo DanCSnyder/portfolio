@@ -27,6 +27,7 @@
         "Designed and built a box-scanning return flow in Vue.js with Lottie.js animation, registering returns as soon as the carrier scans the box instead of waiting on warehouse check-in; custom GA4 funnel events showed a 27% drop in return-process drop-off",
         "Built reusable Vue.js components on the CX design system, working with UX, with text in vue-i18n for future localization, designed for reuse across the 3 CX teams and their work areas",
         "Defined Contentful content structures with product and built the Vue 3 components and store integrations that render them (cart, prospect, shoppable-image modules), so editors could publish new content without code changes",
+        "Built Nuuly features with Claude using spec-driven development, writing the spec before the code",
         "Built internal RMS tooling in TypeScript for a 15-20 agent customer service team: RMA creation and deletion, order-detail integrations and status-based order history filtering to speed inquiry resolution",
         "Shipped a product color picker in Vue.js with logic shared across box edit and the product detail page, driving a 21% increase in box conversion (product swaps to completed boxes)",
         "Solely redesigned subscriber onboarding against a deadline (subscription overview, account creation, waitlist gating), raising overall sign-up conversion by 15%"
