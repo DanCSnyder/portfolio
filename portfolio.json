@@ -16,23 +16,6 @@
   },
   "experience": [
     {
-      "title": "Freelance Software Engineer",
-      "org": "Mahan Electric",
-      "start": "2026-06",
-      "end": "present",
-      "context": "Booking site and owner lead dashboard for a local electrical contractor; launched December 2026",
-      "bullets": [
-        "Built the site and owner dashboard end to end in Next.js, React and TypeScript on Vercel: booking requests saved to PostgreSQL before the owner is notified, with a cron retry and per-IP rate limiting",
-        "Built passwordless magic-link sign-in and a phone-first lead pipeline with status tracking, private notes and a 30-day metrics page, plus a public demo with made-up data guarded by a test",
-        "Closed an SMS-pumping hole before launch (US-only numbers, honeypot) and added GitHub Actions CI running types, lint, format and 28 tests on every pull request",
-        "Moved Google reviews to Places API (New) with a responsive carousel, and added local SEO: titles, canonical URLs, Electrician JSON-LD and share images"
-      ],
-      "highlights": [
-        "brag/entries/2026-12-18.md"
-      ],
-      "_dates_note": "Freelance, alongside Nuuly. Start is the repo creation date (2026-06)."
-    },
-    {
       "title": "Software Engineer",
       "org": "Nuuly",
       "start": "2022-07",
