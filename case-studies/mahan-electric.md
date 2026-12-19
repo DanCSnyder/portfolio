@@ -4,7 +4,7 @@
 
 ## The story
 
-**Context.** Mahan Electric is a locally owned residential electrician in the Greater Philadelphia area: panel upgrades, rewiring, EV chargers, remodels, lighting and troubleshooting. Trades businesses win work by phone, and the owner is on job sites all day. The site has two jobs: make it easy to request service, and make sure no request gets lost before the owner calls back.
+**Context.** Mahan Electric is a locally owned residential electrician in Delaware County, PA: panel upgrades, rewiring, EV chargers, remodels, lighting and troubleshooting. Trades businesses win work by phone, and the owner is on job sites all day. The site has two jobs: make it easy to request service, and make sure no request gets lost before the owner calls back.
 
 **My role and constraints.** I built it end to end, from the first commit to launch, and worked with the owner on copy and branding. Constraints: a small-business budget (pay-per-use services, no paid CMS), one owner as the only admin, and real customer data that must never appear in a public demo.
 
